@@ -1,0 +1,1 @@
+CREATE DATABASE cart_service_db;

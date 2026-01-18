@@ -1,0 +1,32 @@
+[
+  {
+    "model": "book.book",
+    "pk": 1,
+    "fields": {
+      "title": "Clean Architecture",
+      "author": "Robert C. Martin",
+      "price": 25.5,
+      "stock": 10
+    }
+  },
+  {
+    "model": "book.book",
+    "pk": 2,
+    "fields": {
+      "title": "Design Patterns",
+      "author": "GoF",
+      "price": 30.0,
+      "stock": 7
+    }
+  },
+  {
+    "model": "book.book",
+    "pk": 3,
+    "fields": {
+      "title": "Microservices Patterns",
+      "author": "Chris Richardson",
+      "price": 28.0,
+      "stock": 5
+    }
+  }
+]

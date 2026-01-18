@@ -1,0 +1,29 @@
+[
+  {
+    "model": "customer.customer",
+    "pk": 1,
+    "fields": {
+      "name": "Nguyen Van A",
+      "email": "a@gmail.com",
+      "password": "123456"
+    }
+  },
+  {
+    "model": "customer.customer",
+    "pk": 2,
+    "fields": {
+      "name": "Tran Thi B",
+      "email": "b@gmail.com",
+      "password": "123456"
+    }
+  },
+  {
+    "model": "customer.customer",
+    "pk": 3,
+    "fields": {
+      "name": "Le Van C",
+      "email": "c@gmail.com",
+      "password": "123456"
+    }
+  }
+]
